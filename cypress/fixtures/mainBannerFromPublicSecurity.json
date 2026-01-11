@@ -1,0 +1,30 @@
+{
+  "mainBanner": {
+    "bannerItems": [
+      {
+        "officeBannerCampaignModel": null,
+        "link": {
+          "id": "CampaignBannerItem_0",
+          "url": "https://www.gov.il/he/pages/benefits_and_concessions",
+          "isExternal": true
+        },
+        "imgDesktop": {
+          "src": "/blobFolder/office/ministry_of_public_security/he/benefits_for_reserve_servicemen_web.png",
+          "alt": "אגף רישוי ופיקוח כלי ירייה הטבות והקלות לחיילי מילואים פעילים ",
+          "copyrights": "",
+          "description": null
+        },
+        "imgMobile": {
+          "src": "/blobFolder/office/ministry_of_public_security/he/Mobile_benefits_for_reserve_servicemen.png",
+          "alt": "אגף רישוי ופיקוח כלי ירייה הטבות והקלות לחיילי מילואים פעילים ",
+          "copyrights": "",
+          "description": null
+        }
+      }
+    ],
+    "bannerCarouselOptionsModel": {
+      "autoPlay": true,
+      "playInterval": 8000
+    }
+  }
+}
